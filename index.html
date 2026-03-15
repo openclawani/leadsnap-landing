@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeadSnap — Never Lose a Lead Again</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'DM Sans', sans-serif; }
+        h1,h2,h3,h4,h5,h6 { font-family: 'Space Grotesk', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #0c1222 0%, #1a1f35 50%, #0c1222 100%); }
+        .glow-blue { box-shadow: 0 0 60px rgba(59, 130, 246, 0.15); }
+        .card-glow:hover { box-shadow: 0 0 40px rgba(59, 130, 246, 0.1); transform: translateY(-2px); }
+    </style>
+</head>
+<body class="gradient-bg text-white min-h-screen">
+
+    <!-- Nav -->
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-xl border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-blue-500 rounded-lg flex items-center justify-center font-bold text-white">⚡</div>
+                <span class="font-bold text-xl" style="font-family: 'Space Grotesk'">LeadSnap</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm text-slate-300">
+                <a href="#problem" class="hover:text-white transition">Problem</a>
+                <a href="#how" class="hover:text-white transition">How It Works</a>
+                <a href="#pricing" class="hover:text-white transition">Pricing</a>
+            </div>
+            <a href="#pricing" class="bg-blue-500 hover:bg-blue-400 text-white font-semibold px-5 py-2 rounded-lg transition">Start Free Trial</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 bg-blue-500/10 border border-blue-500/20 rounded-full px-4 py-2 mb-8">
+                <span class="text-blue-400 text-sm">🔥 Used by 1,200+ real estate agents</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                Your leads are dying<br>
+                <span class="text-blue-400">while you sleep.</span>
+            </h1>
+            <p class="text-xl text-slate-400 mb-10 max-w-2xl mx-auto">
+                LeadSnap responds to every inquiry in under 60 seconds — 24/7, via SMS, email, and WhatsApp. No more lost deals from slow follow-up.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#pricing" class="bg-blue-500 hover:bg-blue-400 text-white font-bold px-8 py-4 rounded-xl text-lg transition">Start 14-Day Free Trial →</a>
+                <a href="#how" class="border border-slate-700 hover:border-slate-500 px-8 py-4 rounded-xl text-lg transition">See Demo</a>
+            </div>
+            <p class="text-slate-500 text-sm mt-6">Setup in 10 minutes • No credit card required • Cancel anytime</p>
+        </div>
+    </section>
+
+    <!-- Problem -->
+    <section id="problem" class="py-20 px-6 border-y border-slate-800">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">The brutal truth about leads</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-red-500/5 border border-red-500/20 rounded-2xl p-8 text-center">
+                    <div class="text-5xl font-bold text-red-400 mb-2">78%</div>
+                    <p class="text-slate-300">of leads buy from the first agent who responds</p>
+                </div>
+                <div class="bg-red-500/5 border border-red-500/20 rounded-2xl p-8 text-center">
+                    <div class="text-5xl font-bold text-red-400 mb-2">5 min</div>
+                    <p class="text-slate-300">average response time = 40% chance of contact</p>
+                </div>
+                <div class="bg-red-500/5 border border-red-500/20 rounded-2xl p-8 text-center">
+                    <div class="text-5xl font-bold text-red-400 mb-2">$0</div>
+                    <p class="text-slate-300">value of a lead you respond to after 1 hour</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">How LeadSnap Works</h2>
+            <p class="text-slate-400 text-lg">Respond instantly. Qualify automatically. Close more deals.</p>
+        </div>
+        <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
+            <div class="bg-slate-800/50 border border-slate-700 rounded-2xl p-8 card-glow transition">
+                <div class="w-12 h-12 bg-blue-500/10 text-blue-400 rounded-xl flex items-center justify-center text-xl font-bold mb-6">1</div>
+                <h3 class="text-xl font-semibold mb-3">Lead comes in</h3>
+                <p class="text-slate-400">Website form, Zillow, Facebook, Google — any source. LeadSnap captures it instantly.</p>
+            </div>
+            <div class="bg-slate-800/50 border border-slate-700 rounded-2xl p-8 card-glow transition">
+                <div class="w-12 h-12 bg-blue-500/10 text-blue-400 rounded-xl flex items-center justify-center text-xl font-bold mb-6">2</div>
+                <h3 class="text-xl font-semibold mb-3">AI responds in 60s</h3>
+                <p class="text-slate-400">Personalized message via SMS or email. Answers questions, qualifies the lead, books a showing.</p>
+            </div>
+            <div class="bg-slate-800/50 border border-slate-700 rounded-2xl p-8 card-glow transition">
+                <div class="w-12 h-12 bg-blue-500/10 text-blue-400 rounded-xl flex items-center justify-center text-xl font-bold mb-6">3</div>
+                <h3 class="text-xl font-semibold mb-3">You close the deal</h3>
+                <p class="text-slate-400">Get notified with full context. Show up to warm, qualified leads. Close more deals.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results -->
+    <section class="py-20 px-6 border-y border-slate-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-blue-400 mb-2">&lt;60s</div>
+                    <div class="text-slate-400">Response time</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-400 mb-2">3x</div>
+                    <div class="text-slate-400">More lead contact</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-400 mb-2">47%</div>
+                    <div class="text-slate-400">More closings</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-blue-400 mb-2">24/7</div>
+                    <div class="text-slate-400">Never miss a lead</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center mb-16">
+            <h2 class="text-4xl font-bold mb-4">Pricing</h2>
+            <p class="text-slate-400 text-lg">One commission pays for 10+ years of LeadSnap</p>
+        </div>
+        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+            <div class="bg-slate-800/30 border border-slate-700 rounded-2xl p-8">
+                <h3 class="text-xl font-semibold mb-2">Starter</h3>
+                <div class="text-4xl font-bold mb-2">$49<span class="text-lg text-slate-400">/mo</span></div>
+                <p class="text-slate-400 mb-6">For individual agents</p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> 100 leads/month</li>
+                    <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> SMS + Email responses</li>
+                    <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> Basic qualification</li>
+                    <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> Calendar integration</li>
+                </ul>
+                <button onclick="handleCheckout('starter')" class="w-full border border-slate-600 hover:border-slate-400 py-3 rounded-xl font-semibold transition">Start Free Trial</button>
+            </div>
+            <div class="bg-blue-500/5 border-2 border-blue-500/30 rounded-2xl p-8 relative glow-blue">
+                <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-500 text-white text-sm font-bold px-4 py-1 rounded-full">BEST VALUE</div>
+                <h3 class="text-xl font-semibold mb-2">Pro</h3>
+                <div class="text-4xl font-bold mb-2">$99<span class="text-lg text-slate-400">/mo</span></div>
+                <p class="text-slate-400 mb-6">For teams & power users</p>
+                <ul class="space-y-3 mb-8">
+                    <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> Unlimited leads</li>
+                    <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> SMS + Email + WhatsApp</li>
+                    <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> AI qualification + scoring</li>
+                    <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> Multi-channel follow-up</li>
+                    <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> Analytics dashboard</li>
+                    <li class="flex items-center gap-2"><span class="text-blue-400">✓</span> CRM integrations</li>
+                </ul>
+                <button onclick="handleCheckout('pro')" class="w-full bg-blue-500 hover:bg-blue-400 text-white font-bold py-3 rounded-xl transition">Start 14-Day Free Trial</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 px-6 border-t border-slate-800">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-6">Every minute you wait, a lead dies</h2>
+            <p class="text-slate-400 text-lg mb-8">Join 1,200+ agents who never miss a lead</p>
+            <a href="#pricing" class="inline-block bg-blue-500 hover:bg-blue-400 text-white font-bold px-10 py-4 rounded-xl text-lg transition">Start Free Trial →</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <div class="w-6 h-6 bg-blue-500 rounded flex items-center justify-center text-sm font-bold">⚡</div>
+                <span class="font-semibold" style="font-family: 'Space Grotesk'">LeadSnap</span>
+            </div>
+            <div class="flex gap-6 text-sm text-slate-400">
+                <a href="#" class="hover:text-white">Privacy</a>
+                <a href="#" class="hover:text-white">Terms</a>
+                <a href="#" class="hover:text-white">Contact</a>
+            </div>
+            <p class="text-slate-500 text-sm">© 2026 LeadSnap by VrithLabs</p>
+        </div>
+    </footer>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm">
+        <div class="bg-slate-900 border border-slate-700 rounded-2xl p-8 max-w-md w-full mx-4">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-xl font-semibold">Start Your Free Trial</h3>
+                <button onclick="closeModal()" class="text-slate-400 hover:text-white text-2xl">&times;</button>
+            </div>
+            <div id="modalContent">
+                <p class="text-slate-400 mb-6">Enter your email to start your 14-day free trial.</p>
+                <input type="email" id="emailInput" placeholder="you@example.com" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 mb-4 focus:outline-none focus:border-blue-500">
+                <button onclick="submitEmail()" class="w-full bg-blue-500 hover:bg-blue-400 text-white font-bold py-3 rounded-xl transition">Start Free Trial →</button>
+            </div>
+            <div id="successContent" class="hidden text-center py-8">
+                <div class="text-5xl mb-4">🎉</div>
+                <h4 class="text-xl font-semibold mb-2">You're in!</h4>
+                <p class="text-slate-400">Check your email for setup instructions.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let selectedPlan = 'starter';
+        function handleCheckout(plan) {
+            selectedPlan = plan;
+            document.getElementById('paymentModal').classList.remove('hidden');
+            document.getElementById('paymentModal').classList.add('flex');
+        }
+        function closeModal() {
+            document.getElementById('paymentModal').classList.add('hidden');
+            document.getElementById('paymentModal').classList.remove('flex');
+            document.getElementById('modalContent').classList.remove('hidden');
+            document.getElementById('successContent').classList.add('hidden');
+        }
+        function submitEmail() {
+            const email = document.getElementById('emailInput').value;
+            if (email && email.includes('@')) {
+                document.getElementById('modalContent').classList.add('hidden');
+                document.getElementById('successContent').classList.remove('hidden');
+                console.log('Signup:', { plan: selectedPlan, email: email });
+            }
+        }
+        document.getElementById('paymentModal').addEventListener('click', function(e) {
+            if (e.target === this) closeModal();
+        });
+    </script>
+</body>
+</html>
